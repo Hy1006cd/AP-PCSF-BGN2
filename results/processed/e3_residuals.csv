@@ -1,0 +1,13 @@
+shape,n,newton_res_max,linear_res_final,cond_est,area_rel_max,status
+ellipse,1,8.698e-13,8.338e-27,9.764e+08,4.284e-14,ok
+ellipse,2,3.857e-14,1.226e-25,8.772e+08,2.036e-14,ok
+ellipse,3,9.392e-13,2.436e-26,8.636e+08,3.958e-15,ok
+ellipse,4,9.925e-13,4.087e-27,7.219e+08,5.796e-15,ok
+flower,1,2.689e-12,1.988e-28,1.169e+07,2.376e-13,expected_fail
+flower,2,1.008e+01,6.857e-28,1.627e+07,5.911e-03,expected_fail
+flower,3,nan,nan,nan,nan,expected_fail
+flower,4,nan,nan,nan,nan,expected_fail
+circle,1,1.658e-13,1.655e-17,6.856e+17,2.827e-16,ok
+circle,2,2.092e-12,4.183e-18,2.790e+17,3.577e-14,ok_stagnation
+circle,3,5.045e-10,5.143e-21,1.353e+15,4.825e-12,ok_stagnation
+circle,4,6.026e-11,1.256e-17,3.330e+17,3.759e-12,ok_stagnation

@@ -1,0 +1,130 @@
+{
+  "experiment": "E8_regression",
+  "tests": [
+    {
+      "test": "test_area_identity.py",
+      "exit": 0,
+      "pass_": true
+    },
+    {
+      "test": "test_area_step.py",
+      "exit": 0,
+      "pass_": true
+    },
+    {
+      "test": "test_energy_identity.py",
+      "exit": 0,
+      "pass_": true
+    },
+    {
+      "test": "test_final_step_diagnostics.py",
+      "exit": 0,
+      "pass_": true
+    },
+    {
+      "test": "test_jacobian.py",
+      "exit": 0,
+      "pass_": true
+    },
+    {
+      "test": "test_mean_annihilation.py",
+      "exit": 0,
+      "pass_": true
+    },
+    {
+      "test": "test_min_nonadjacent_distance.py",
+      "exit": 0,
+      "pass_": true
+    },
+    {
+      "test": "test_n1_regression.py",
+      "exit": 0,
+      "pass_": true
+    },
+    {
+      "test": "test_naive_area.py",
+      "exit": 0,
+      "pass_": true
+    },
+    {
+      "test": "test_regularization_area.py",
+      "exit": 0,
+      "pass_": true
+    },
+    {
+      "test": "test_smoke_convergence.py",
+      "exit": 0,
+      "pass_": true
+    },
+    {
+      "test": "test_startup_area.py",
+      "exit": 0,
+      "pass_": true
+    }
+  ],
+  "observations": {
+    "area_identity": 2.068e-15,
+    "energy_identity": 1.227e-12,
+    "jacobian": 5.694e-11,
+    "multiplier": 1.11e-15,
+    "n1_jst": 1.132e-14,
+    "startup": 8.882e-16,
+    "regularization": 2.42e-12
+  },
+  "N": 2048,
+  "T": 0.25,
+  "Ms": [
+    20,
+    40,
+    80
+  ],
+  "rows": [
+    {
+      "name": "E8_ellipse_n1_N2048_M20",
+      "M": 20,
+      "tau": 0.0125,
+      "sp_l_distance": 4.200396268203834e-05,
+      "area_diff": 2.209330076971382e-06,
+      "sp_area": 4.2407462278732056e-16,
+      "l_area": 2.5158936087228374e-05,
+      "sp_wall": 0.4614,
+      "l_wall": 0.153,
+      "order": null,
+      "area_order": null
+    },
+    {
+      "name": "E8_ellipse_n1_N2048_M40",
+      "M": 40,
+      "tau": 0.00625,
+      "sp_l_distance": 1.3178026169444217e-05,
+      "area_diff": 7.757130373458167e-07,
+      "sp_area": 8.05741783295909e-15,
+      "l_area": 6.962190938706162e-06,
+      "sp_wall": 0.8961,
+      "l_wall": 0.2914,
+      "order": 1.672391142290405,
+      "area_order": 1.5100140212120308
+    },
+    {
+      "name": "E8_ellipse_n1_N2048_M80",
+      "M": 80,
+      "tau": 0.003125,
+      "sp_l_distance": 6.4731769632289925e-06,
+      "area_diff": 2.6077538027965974e-07,
+      "sp_area": 3.110163283522209e-12,
+      "l_area": 1.8239332480073185e-06,
+      "sp_wall": 1.7247,
+      "l_wall": 0.5486,
+      "order": 1.0255884470254972,
+      "area_order": 1.572715377486877
+    }
+  ],
+  "orders": [
+    1.672391142290405,
+    1.0255884470254972
+  ],
+  "area_orders": [
+    1.5100140212120308,
+    1.572715377486877
+  ]
+}

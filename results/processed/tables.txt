@@ -1,0 +1,282 @@
+### E1 Temporal convergence
+
+**Table 3.** E1: raw errors, adjacent ratios and fitted temporal order for APB-BGN2, L-BGN2 and naive BGN2 ($n=1$–$4$; $n=1$ is the AP-CSF regression; $N=2048$, $M=5,10,20,40,80,160$, $T=0.2$). Floor-limited points and failed runs (L-BGN2 at $n=3,4$) are marked.
+
+| scheme | n | M | tau | d_M | ratio | order | d_H | order_H | flag |
+|---|---|---|---|---|---|---|---|---|---|
+| APB | 1 | 5 | 4.00e-02 | 1.425e-03 |  |  | 2.218e-04 |  |  |
+| APB | 1 | 10 | 2.00e-02 | 4.263e-04 | 3.34 | 1.74 | 1.404e-04 | 0.66 |  |
+| APB | 1 | 20 | 1.00e-02 | 1.036e-04 | 4.12 | 2.04 | 3.563e-05 | 1.98 |  |
+| APB | 1 | 40 | 5.00e-03 | 2.429e-05 | 4.26 | 2.09 | 1.037e-05 | 1.78 |  |
+| APB | 1 | 80 | 2.50e-03 | 8.518e-06 | 2.85 | 1.51 | 4.101e-06 | 1.34 | floor |
+| APB | 1 | 160 | 1.25e-03 | 8.354e-06 | 1.02 | 0.03 | 3.957e-06 | 0.05 | floor |
+| L | 1 | 5 | 4.00e-02 | 3.581e-03 |  |  | 1.012e-03 |  |  |
+| L | 1 | 10 | 2.00e-02 | 4.930e-04 | 7.26 | 2.86 | 1.817e-04 | 2.48 |  |
+| L | 1 | 20 | 1.00e-02 | 1.229e-04 | 4.01 | 2.00 | 4.811e-05 | 1.92 |  |
+| L | 1 | 40 | 5.00e-03 | 2.931e-05 | 4.19 | 2.07 | 1.384e-05 | 1.80 |  |
+| L | 1 | 80 | 2.50e-03 | 8.345e-06 | 3.51 | 1.81 | 5.016e-06 | 1.46 | floor |
+| L | 1 | 160 | 1.25e-03 | 7.919e-06 | 1.05 | 0.08 | 3.493e-06 | 0.52 | floor |
+| naive | 1 | 5 | 4.00e-02 | 3.581e-03 |  |  | 1.012e-03 |  |  |
+| naive | 1 | 10 | 2.00e-02 | 4.930e-04 | 7.26 | 2.86 | 1.817e-04 | 2.48 |  |
+| naive | 1 | 20 | 1.00e-02 | 1.229e-04 | 4.01 | 2.00 | 4.811e-05 | 1.92 |  |
+| naive | 1 | 40 | 5.00e-03 | 2.931e-05 | 4.19 | 2.07 | 1.384e-05 | 1.80 |  |
+| naive | 1 | 80 | 2.50e-03 | 8.345e-06 | 3.51 | 1.81 | 5.016e-06 | 1.46 | floor |
+| naive | 1 | 160 | 1.25e-03 | 7.919e-06 | 1.05 | 0.08 | 3.493e-06 | 0.52 | floor |
+| APB | 2 | 5 | 4.00e-02 | 4.017e-03 |  |  | 7.167e-04 |  |  |
+| APB | 2 | 10 | 2.00e-02 | 1.096e-03 | 3.67 | 1.87 | 3.721e-04 | 0.95 |  |
+| APB | 2 | 20 | 1.00e-02 | 2.694e-04 | 4.07 | 2.02 | 7.597e-05 | 2.29 |  |
+| APB | 2 | 40 | 5.00e-03 | 6.420e-05 | 4.20 | 2.07 | 2.048e-05 | 1.89 |  |
+| APB | 2 | 80 | 2.50e-03 | 1.442e-05 | 4.45 | 2.15 | 6.776e-06 | 1.60 | floor |
+| APB | 2 | 160 | 1.25e-03 | 6.940e-06 | 2.08 | 1.06 | 3.505e-06 | 0.95 | floor |
+| L | 2 | 5 | 4.00e-02 | 2.020e-02 |  |  | 1.185e-02 |  |  |
+| L | 2 | 10 | 2.00e-02 | 8.346e-03 | 2.42 | 1.28 | 4.737e-03 | 1.32 |  |
+| L | 2 | 20 | 1.00e-02 | 1.788e-03 | 4.67 | 2.22 | 1.244e-03 | 1.93 |  |
+| L | 2 | 40 | 5.00e-03 | 5.579e-04 | 3.21 | 1.68 | 4.356e-04 | 1.51 |  |
+| L | 2 | 80 | 2.50e-03 | 1.733e-04 | 3.22 | 1.69 | 1.441e-04 | 1.60 |  |
+| L | 2 | 160 | 1.25e-03 | 5.489e-05 | 3.16 | 1.66 | 4.586e-05 | 1.65 |  |
+| naive | 2 | 5 | 4.00e-02 | 1.316e-02 |  |  | 3.163e-03 |  |  |
+| naive | 2 | 10 | 2.00e-02 | 1.624e-03 | 8.10 | 3.02 | 6.276e-04 | 2.33 |  |
+| naive | 2 | 20 | 1.00e-02 | 4.463e-04 | 3.64 | 1.86 | 1.600e-04 | 1.97 |  |
+| naive | 2 | 40 | 5.00e-03 | 1.215e-04 | 3.67 | 1.88 | 4.766e-05 | 1.75 |  |
+| naive | 2 | 80 | 2.50e-03 | 3.119e-05 | 3.90 | 1.96 | 1.434e-05 | 1.73 |  |
+| naive | 2 | 160 | 1.25e-03 | 8.865e-06 | 3.52 | 1.81 | 5.107e-06 | 1.49 | floor |
+| APB | 3 | 5 | 4.00e-02 | 8.487e-03 |  |  | 1.725e-03 |  |  |
+| APB | 3 | 10 | 2.00e-02 | 1.831e-03 | 4.63 | 2.21 | 6.523e-04 | 1.40 |  |
+| APB | 3 | 20 | 1.00e-02 | 4.481e-04 | 4.09 | 2.03 | 1.062e-04 | 2.62 |  |
+| APB | 3 | 40 | 5.00e-03 | 1.032e-04 | 4.34 | 2.12 | 2.795e-05 | 1.93 |  |
+| APB | 3 | 80 | 2.50e-03 | 2.161e-05 | 4.78 | 2.26 | 8.792e-06 | 1.67 |  |
+| APB | 3 | 160 | 1.25e-03 | 7.093e-06 | 3.05 | 1.61 | 4.454e-06 | 0.98 | floor |
+| L | 3 | 5 | 4.00e-02 | 2.505e-01 |  |  | 1.471e-01 |  | series_fail |
+| L | 3 | 10 | 2.00e-02 | 4.968e-01 | 0.50 | -0.99 |  |  | F_MESH;series_fail |
+| L | 3 | 20 | 1.00e-02 |  |  |  |  |  | F_MESH;F_SELF;series_fail |
+| L | 3 | 40 | 5.00e-03 |  |  |  |  |  | F_MESH;F_SELF;series_fail |
+| L | 3 | 80 | 2.50e-03 |  |  |  |  |  | F_MESH;F_SELF;series_fail |
+| L | 3 | 160 | 1.25e-03 |  |  |  |  |  | F_MESH;F_SELF;series_fail |
+| naive | 3 | 5 | 4.00e-02 | 2.710e-02 |  |  | 5.828e-03 |  |  |
+| naive | 3 | 10 | 2.00e-02 | 3.082e-03 | 8.79 | 3.14 | 1.272e-03 | 2.20 |  |
+| naive | 3 | 20 | 1.00e-02 | 9.244e-04 | 3.33 | 1.74 | 3.261e-04 | 1.96 |  |
+| naive | 3 | 40 | 5.00e-03 | 3.006e-04 | 3.08 | 1.62 | 1.150e-04 | 1.50 |  |
+| naive | 3 | 80 | 2.50e-03 | 9.841e-05 | 3.05 | 1.61 | 3.847e-05 | 1.58 |  |
+| naive | 3 | 160 | 1.25e-03 | 3.189e-05 | 3.09 | 1.63 | 1.278e-05 | 1.59 |  |
+| APB | 4 | 5 | 4.00e-02 | 7.209e-03 |  |  | 4.152e-03 |  |  |
+| APB | 4 | 10 | 2.00e-02 | 3.275e-03 | 2.20 | 1.14 | 1.049e-03 | 1.98 |  |
+| APB | 4 | 20 | 1.00e-02 | 8.536e-04 | 3.84 | 1.94 | 1.759e-04 | 2.58 |  |
+| APB | 4 | 40 | 5.00e-03 | 2.034e-04 | 4.20 | 2.07 | 4.708e-05 | 1.90 |  |
+| APB | 4 | 80 | 2.50e-03 | 4.266e-05 | 4.77 | 2.25 | 1.356e-05 | 1.80 |  |
+| APB | 4 | 160 | 1.25e-03 | 1.071e-05 | 3.98 | 1.99 | 6.404e-06 | 1.08 | floor |
+| L | 4 | 5 | 4.00e-02 | 3.762e-01 |  |  | 1.905e-01 |  | series_fail |
+| L | 4 | 10 | 2.00e-02 |  |  |  |  |  | F_MESH;F_SELF;series_fail |
+| L | 4 | 20 | 1.00e-02 |  |  |  |  |  | F_MESH;series_fail |
+| L | 4 | 40 | 5.00e-03 |  |  |  |  |  | F_MESH;series_fail |
+| L | 4 | 80 | 2.50e-03 |  |  |  |  |  | F_MESH;series_fail |
+| L | 4 | 160 | 1.25e-03 |  |  |  |  |  | F_MESH;series_fail |
+| naive | 4 | 5 | 4.00e-02 | 3.445e-02 |  |  | 9.424e-03 |  |  |
+| naive | 4 | 10 | 2.00e-02 | 5.551e-03 | 6.21 | 2.63 | 2.157e-03 | 2.13 |  |
+| naive | 4 | 20 | 1.00e-02 | 1.908e-03 | 2.91 | 1.54 | 6.094e-04 | 1.82 |  |
+| naive | 4 | 40 | 5.00e-03 | 6.731e-04 | 2.83 | 1.50 | 2.424e-04 | 1.33 |  |
+| naive | 4 | 80 | 2.50e-03 | 2.548e-04 | 2.64 | 1.40 | 9.231e-05 | 1.39 |  |
+| naive | 4 | 160 | 1.25e-03 | 9.958e-05 | 2.56 | 1.36 | 3.318e-05 | 1.48 |  |
+
+**Fit summary**
+
+| scheme | n | status | fit_all | fit_M10 | points_all | points_M10 | e_ref/e_min |
+|---|---|---|---|---|---|---|---|
+| APB | 1 | ok | 1.97 | 2.07 | 4 | 3 | 0.096 |
+| L | 1 | ok | 2.28 | 2.04 | 4 | 3 | 0.080 |
+| naive | 1 | ok | 2.28 | 2.04 | 4 | 3 | 0.080 |
+| APB | 2 | ok | 1.99 | 2.05 | 4 | 3 | 0.033 |
+| L | 2 | ok | 1.74 | 1.79 | 6 | 5 | 0.039 |
+| naive | 2 | ok | 2.12 | 1.90 | 5 | 4 | 0.069 |
+| APB | 3 | ok | 2.14 | 2.13 | 5 | 4 | 0.102 |
+| L | 3 | fail | -- | -- | 1 | 0 | -- |
+| naive | 3 | ok | 1.86 | 1.64 | 6 | 5 | 0.069 |
+| APB | 4 | ok | 1.88 | 2.09 | 5 | 4 | 0.059 |
+| L | 4 | fail | -- | -- | 1 | 0 | -- |
+| naive | 4 | ok | 1.63 | 1.45 | 6 | 5 | 0.025 |
+
+> floor: marked by the same-grid metric floor; fail: F_* flag; series_fail: the (scheme,n) series contains a failed run. M=5 is pre-asymptotic when the M=5->10 ratio is below 1.8.
+
+### E2 Spatial convergence
+
+**Table 4.** E2: raw errors, adjacent ratios and fitted spatial order for APB-BGN2 ($n=2,3$; $N=64,128,256,512$; $M=320$; $T=0.2$; $N_{\rm ref}=2048$).
+
+| n | N | h | d_M | order | d_H | order_H | status |
+|---|---|---|---|---|---|---|---|
+| 2 | 64 | 1.513e-01 | 1.035e-02 |  | 3.458e-03 |  | ok |
+| 2 | 128 | 7.568e-02 | 2.558e-03 | 2.02 | 8.246e-04 | 2.07 | ok |
+| 2 | 256 | 3.784e-02 | 6.646e-04 | 1.94 | 2.390e-04 | 1.79 | ok |
+| 2 | 512 | 1.892e-02 | 1.650e-04 | 2.01 | 6.555e-05 | 1.87 | ok |
+| 3 | 64 | 1.513e-01 | 1.072e-02 |  | 3.560e-03 |  | ok |
+| 3 | 128 | 7.568e-02 | 2.623e-03 | 2.03 | 7.769e-04 | 2.20 | ok |
+| 3 | 256 | 3.784e-02 | 6.768e-04 | 1.95 | 2.390e-04 | 1.70 | ok |
+| 3 | 512 | 1.892e-02 | 1.686e-04 | 2.01 | 5.888e-05 | 2.02 | ok |
+
+> n=2: e_ref=7.87e-06, e_ref/e_min=0.048, orders(d_M)=2.02 1.94 2.01; n=3: e_ref=8.11e-06, e_ref/e_min=0.048, orders(d_M)=2.03 1.95 2.01; M=320: e_t=7.19e-06, e_space(N=512)=1.65e-04, ratio=0.044, floor check passed=True; stability scan (n=2, N=64/256/512): 12/18 ok; failed M values: 2560, 384, 448, 512
+
+### E3 Area conservation
+
+**Table 5.** E3: relative area error, Newton and linear residuals, and condition-number estimate (ellipse, flower and circle; $n=1$–$4$; $N=256$, $M=320$, $T=1$). Panels: area error by scheme; APB final-step residuals; $n=1$ regression; flower BGN1-AGA baseline.
+
+**A. Area error**
+
+| shape | n | e_A APB | e_A L | e_A naive | flag |
+|---|---|---|---|---|---|
+| ellipse | 1 | 4.28e-14 | 5.31e-06 | 5.31e-06 |  |
+| ellipse | 2 | 2.04e-14 | 7.24e-05 | 2.72e-05 |  |
+| ellipse | 3 | 3.96e-15 | -- | 8.52e-05 | L:scheme_fail |
+| ellipse | 4 | 5.80e-15 | -- | 2.03e-04 | L:scheme_fail |
+| flower | 1 | -- | -- | -- | APB:expected_fail; L:expected_fail; naive:expected_fail |
+| flower | 2 | -- | -- | -- | APB:expected_fail; L:expected_fail; naive:expected_fail |
+| flower | 3 | -- | -- | -- | APB:expected_fail; L:expected_fail; naive:expected_fail |
+| flower | 4 | -- | -- | -- | APB:expected_fail; L:expected_fail; naive:expected_fail |
+| circle | 1 | 2.83e-16 | 2.83e-16 | 2.83e-16 |  |
+| circle | 2 | 3.58e-14* | 1.56e-15 | 1.70e-15 | APB:stag |
+| circle | 3 | 4.83e-12* | -- | 5.65e-16 | APB:stag; L:scheme_fail |
+| circle | 4 | 3.76e-12* | -- | 1.70e-15 | APB:stag; L:scheme_fail |
+
+> `*` = bounded run with Newton stagnation at the tolerance; `--` = failed run (see flag).
+
+**B. APB solver residuals (final step)**
+
+| shape | n | Newton res | linear res | cond_2(J) | e_A | status |
+|---|---|---|---|---|---|---|
+| ellipse | 1 | 8.70e-13 | 8.34e-27 | 9.76e+08 | 4.28e-14 | ok |
+| ellipse | 2 | 3.86e-14 | 1.23e-25 | 8.77e+08 | 2.04e-14 | ok |
+| ellipse | 3 | 9.39e-13 | 2.44e-26 | 8.64e+08 | 3.96e-15 | ok |
+| ellipse | 4 | 9.92e-13 | 4.09e-27 | 7.22e+08 | 5.80e-15 | ok |
+| flower | 1 | 2.69e-12 | 1.99e-28 | 1.17e+07 | 2.38e-13 | expected_fail |
+| flower | 2 | 1.01e+01 | 6.86e-28 | 1.63e+07 | 5.91e-03 | expected_fail |
+| flower | 3 | nan | nan | nan | nan | expected_fail |
+| flower | 4 | nan | nan | nan | nan | expected_fail |
+| circle | 1 | 1.66e-13 | 1.66e-17 | 6.86e+17 | 2.83e-16 | ok |
+| circle | 2 | 2.09e-12 | 4.18e-18 | 2.79e+17 | 3.58e-14 | ok_stagnation |
+| circle | 3 | 5.04e-10 | 5.14e-21 | 1.35e+15 | 4.83e-12 | ok_stagnation |
+| circle | 4 | 6.03e-11 | 1.26e-17 | 3.33e+17 | 3.76e-12 | ok_stagnation |
+
+**C. $n=1$ regression (ellipse, $T=0.25$)**
+
+| N | M | d_M(APB,L) | relative area difference |
+|---|---|---|---|
+| 2048 | 20 | 4.20e-05 | 2.21e-06 |
+| 2048 | 40 | 1.32e-05 | 7.76e-07 |
+| 2048 | 80 | 6.47e-06 | 2.61e-07 |
+| 2048 | 160 | 5.05e-06 | 1.05e-07 |
+| 512 | 20 | 9.42e-05 | 2.96e-06 |
+| 512 | 40 | 8.61e-05 | 1.49e-06 |
+| 512 | 80 | 7.79e-05 | 8.17e-07 |
+| 512 | 160 | 8.82e-05 | 3.17e-07 |
+
+**D. Flower baseline (BGN1-AGA)**
+
+| n | e_A | Psi^M | Newton fail |
+|---|---|---|---|
+| 1 | 1.19e-14 | 1.269 | 0 |
+| 2 | 4.11e-16 | 1.352 | 0 |
+| 3 | 4.11e-16 | 1.390 | 0 |
+| 4 | 2.74e-16 | 1.408 | 0 |
+
+### E5 Long-time behavior
+
+**Table 7.** E5: final roundness, equilibrium radius, relative area error, and regularization calls (ellipse: $M=200$, $T=2$; flower: $M=500$, $T=5$; $N=512$). The ellipse uses the D1-rev2 safety net $\Psi_{\max}=2.0$ and is a mixed APB-BGN2/D1 format (APB steps 129/77/53 for $n=2/3/4$); $n=1$ is marginal. The largest ellipse $e_A$ is $3.17\times10^{-14}$.
+
+| shape | scheme | variant | n | roundness | R_inf | R_inf rel | rdev | e_A | reg calls | status |
+|---|---|---|---|---|---|---|---|---|---|---|
+| ellipse | APB | plain | 1 | 0.999493 | 1.410176 | 2.85e-03 | 1.82e-02 | 5.63e-11 | 0 | marginal |
+| flower | BGN1-AGA | plain | 1 | 0.999987 | 2.030965 | 1.29e-05 | 1.29e-05 | 2.04e-11 | 0 | ok |
+| ellipse | APB | plain | 2 | 0.999941 | 1.412836 | 9.62e-04 | 5.39e-03 | 2.83e-14 | 70 | ok |
+| flower | BGN1-AGA | g | 2 | 0.999987 | 2.030965 | 1.30e-05 | 1.30e-05 | 3.26e-11 | 0 | ok |
+| ellipse | APB | plain | 3 | 0.999958 | 1.413276 | 6.51e-04 | 4.21e-03 | 3.17e-14 | 122 | ok |
+| flower | BGN1-AGA | plain | 3 | 0.999987 | 2.030965 | 1.30e-05 | 1.31e-05 | 1.31e-11 | 0 | ok |
+| ellipse | APB | plain | 4 | 0.999942 | 1.413072 | 7.95e-04 | 5.34e-03 | 4.10e-15 | 146 | ok |
+| flower | BGN1-AGA | g | 4 | 0.999987 | 2.030965 | 1.31e-05 | 1.31e-05 | 1.84e-11 | 0 | ok |
+
+> Ellipse uses APB-BGN2 with the D1-rev2 safety net $\Psi_{\max}=2.0$; $n=1$ is the AP-CSF regression and is reported as `marginal` (roundness $0.999493<0.9995$, $R_{\rm inf}$ deviation $2.85\times10^{-3}>10^{-3}$). Of the 199 regularizable steps, the APB step counts are 129/77/53 (64.8%/38.7%/26.6%) for $n=2/3/4$, so $n=2$ is APB-dominated while $n=3,4$ are BGN1-AGA-dominated mixed runs. Flower uses BGN1-AGA (sign-preserving $g$ for even $n$), first order.
+
+### E7b Nonconvex flower
+
+**Table 8.** E7b: flower comparison of the plain power $\kappa^n$ and the sign-preserving $g(\kappa)=\kappa|\kappa|^{n-1}$ at $n=2,3,4$ ($N=512$, $M=80$, $T=0.2$). $V_{\mathrm{tip}}=-g(\kappa_{\min})+\langle g\rangle$ is the initial tip normal velocity; the continuum value is $\kappa_{\min}=-13.55$ and the discrete $N=512$ value is $-12.87$; the tabulated $V_{\mathrm{tip}}$ uses the discrete $N=512$ data. APB-BGN2 uses no regularization; BGN1-AGA is the first-order fallback. Panel B reports the APB run with the D1-rev1 safety net ($\Psi_{\max}=2.0$). Failures are reported, not hidden.
+
+**A. Plain power vs. sign-preserving $g$ (reg-off)**
+
+| n | variant | $\kappa_{\min}$ | $V_{\mathrm{tip}}(0)$ | APB (reg-off) | BGN1-AGA |
+|---|---|---|---|---|---|
+| 2 | plain | -12.87 | -156.8 | sing. @46 $\Psi$>10@2 | Newton div. @2 (77/80) $\Psi$>10@41 |
+| 2 | $g$ | -12.87 | +163 | mesh blow-up $\Psi$>10@19 | ok ($\Psi^M$=1.40) |
+| 3 | plain | -12.87 | +2087 | Newton div. @67 (14/80) $\Psi$>10@8 | ok ($\Psi^M$=1.43) |
+| 3 | $g$ | -12.87 | +2087 | Newton div. @67 (13/80) $\Psi$>10@8 | ok ($\Psi^M$=1.43) |
+| 4 | plain | -12.87 | -2.675e+04 | sing. @23 $\Psi$>10@1 | Newton div. @1 (80/80) $\Psi$>10@70 |
+| 4 | $g$ | -12.87 | +2.687e+04 | sing. @38 $\Psi$>10@6 | ok ($\Psi^M$=1.45) |
+
+> `sing.` = singular linear system at the terminal step (the mesh had already degraded); `Newton div.` = Newton non-convergence over the run; `@k` = the terminal step (singular) or the first failing step (Newton); `$\Psi$>10@k` = first step with mesh ratio above 10. For odd $n$ the two powers coincide mathematically; the tabulated runs differ only by round-off before the instability, which is then amplified (see the E7b report).
+
+**B. APB + D1-rev1 safety net ($\Psi_{\max}=2.0$, $g$)**
+
+| n | reg calls / M | $\Psi_{\max}$ | $e_A$ | status |
+|---|---|---|---|---|
+| 2 | 74/80 | 2.412 | 4.11e-16 | ok |
+| 3 | 77/80 | 2.128 | 5.48e-16 | ok |
+| 4 | 77/80 | 3.140 | 9.60e-16 | ok |
+
+> 74–77 of 80 steps are replaced by BGN1-AGA, so the regularized run is effectively first order; it is reported as a stability remedy, not as a second-order result.
+
+### E6 Newton and cost
+
+| scheme | wall(s) | Newton(mean) | Newton(max) | LU | area | err vs APB | err vs E1 ref |
+|---|---|---|---|---|---|---|---|
+| APB | 1.495 | 2.0 | 3 | 161 | 1.13e-15 | 0.000e+00 | 1.442e-05 |
+| L | 0.484 | 0.0 | 3 | 82 | 9.41e-06 | 1.727e-04 | 1.733e-04 |
+| BGN1-AGA | 1.489 | 2.0 | 3 | 162 | 6.19e-14 | 2.032e-03 | 2.021e-03 |
+
+### E4/E7 energy and mesh
+
+**Table 6.** E4/E7: energy and perimeter violations, mesh ratio, and regularization summary (E4: 36 configurations; E7: ellipse, $n=2$, $N=512$, $M=80$, $T=0.2$, with the $T=2$ stress run and the order test). D1-rev1 sets $\Psi_{\max}=2.0$; the $\Psi_{\max}=1.5$ control is reported.
+
+**A. E4 (36 configurations x 3 schemes)**
+
+| scheme | n | bounded/total | viol E | viol L (seq) | max Psi | flags |
+|---|---|---|---|---|---|---|
+| APB | 1 | 6/9 | 0 | -- | 2.00 | exp 3; sfail 0; fail 0 |
+| L | 1 | 9/9 | 0 | -- | 2.00 | exp 0; sfail 0; fail 0 |
+| BGN1-AGA | 1 | 9/9 | -- | 0 | 2.00 | exp 0; sfail 0; fail 0 |
+| APB | 2 | 7/9 | 0 | -- | 2.04 | exp 2; sfail 0; fail 0 |
+| L | 2 | 7/9 | 0 | -- | 3.39 | exp 2; sfail 0; fail 0 |
+| BGN1-AGA | 2 | 9/9 | -- | 0 | 2.00 | exp 0; sfail 0; fail 0 |
+| APB | 3 | 6/9 | 0 | -- | 2.00 | exp 3; sfail 0; fail 0 |
+| L | 3 | 1/9 | 0 | -- | 1.00 | exp 3; sfail 5; fail 0 |
+| BGN1-AGA | 3 | 9/9 | -- | 0 | 2.00 | exp 0; sfail 0; fail 0 |
+| APB | 4 | 6/9 | 0 | -- | 2.00 | exp 3; sfail 0; fail 0 |
+| L | 4 | 1/9 | 0 | -- | 1.00 | exp 3; sfail 5; fail 0 |
+| BGN1-AGA | 4 | 9/9 | -- | 0 | 2.00 | exp 0; sfail 0; fail 0 |
+
+> `bounded` = ok + stagnation + solver-level; `exp` = expected_fail (nonconvex flower); `sfail` = scheme_fail (L at n>=3); `fail` = unexpected.
+
+**B. E7 (ellipse, n=2, N=512)**
+
+| case | Psi^0 | Psi^M | Psi_max | reg calls | order fit |
+|---|---|---|---|---|---|
+| main_off | 2.000 | 1.352 | 2.000 | 0 | 2.07 |
+| main_on20 | 2.000 | 1.352 | 2.000 | 0 | 2.07 |
+| main_on15 | 2.000 | 1.804 | 2.000 | 79 | 1.05 |
+| stress_off | 2.000 | 2.792 | 2.792 | 0 | -- |
+| stress_on20 | 2.000 | 2.022 | 2.022 | 70 | -- |
+| stress_on15 | 2.000 | 1.559 | 2.000 | 199 | -- |
+
+> `main`: T=0.2, M=80; `stress`: T=2, M=200. `on20` = D1-rev1 threshold 2.0; `on15` = frozen control. Order fit at N=2048, M=20/40 (the M=80/160 points are floor-limited). The reg-off/on20 sequence is bitwise identical to the E1 APB n=2 runs, so 2.07 is the E1 fit, not an independent E7 measurement; the independent E7 order evidence is the on15 control (1.05).
+
+### E8 Verification (Table C.1)
+
+**Table C.1.** Verification of the implementation (E8): area and energy identities, Jacobian finite differences, multiplier, $n=1$ regression, startup area, and regularization area (D1 BGN1-AGA). Acceptance thresholds: area $10^{-11}$, energy $10^{-10}$, Jacobian $10^{-6}$ (relative), multiplier $10^{-12}$, $n=1$ regression $10^{-6}$, startup $10^{-11}$, regularization $10^{-11}$. The $n=1$ block has two rows: the JST single-step regression and the SP--L area difference; all 12 tests are run.
+
+| quantity | observed | threshold | result |
+|---|---|---|---|
+| area identity | 2.07e-15 | $10^{-11}$ | PASS |
+| energy identity | 1.23e-12 | $10^{-10}$ | PASS |
+| Jacobian finite difference (relative) | 5.69e-11 | $10^{-6}$ | PASS |
+| multiplier (mean annihilation) | 1.11e-15 | $10^{-12}$ | PASS |
+| $n=1$ JST single-step ($dX$) | 1.13e-14 | $10^{-6}$ | PASS |
+| $n=1$ SP--L area difference ($M=80$) | 2.61e-07 | $10^{-6}$ | PASS |
+| startup area (BGN1-AGA) | 8.88e-16 | $10^{-11}$ | PASS |
+| regularization area (D1) | 2.42e-12 | $10^{-11}$ | PASS |
+| test suite | 12/12 | 12/12 | PASS |
+
+> Observed values are from `results/logs/tests.txt` and `e8_regression.json`; they are not thresholds. E8 verifies the implementation, not convergence.

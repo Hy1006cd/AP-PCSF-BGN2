@@ -1,0 +1,82 @@
+{
+  "experiment": "v13_c3_scaling",
+  "T": 0.2,
+  "M": 80,
+  "n": 2,
+  "tol": 1e-12,
+  "maxit": 20,
+  "rows": [
+    {
+      "N": 128,
+      "wall_s": 0.4007,
+      "time_per_step_ms": 5.00875,
+      "lu_s": 0.07140029221773148,
+      "lu_per_step_ms": 0.8925036527216434,
+      "lu_fraction": 0.17818889996938228,
+      "lu_count": 242,
+      "newton_mean": 2.025,
+      "newton_max": 3,
+      "newton_fail": 0,
+      "area_rel_max": 2.8282954099701096e-16,
+      "status": "ok"
+    },
+    {
+      "N": 256,
+      "wall_s": 0.4651,
+      "time_per_step_ms": 5.813750000000001,
+      "lu_s": 0.11704369727522135,
+      "lu_per_step_ms": 1.4630462159402668,
+      "lu_fraction": 0.2516527569882205,
+      "lu_count": 242,
+      "newton_mean": 2.025,
+      "newton_max": 3,
+      "newton_fail": 0,
+      "area_rel_max": 2.8274435802710156e-16,
+      "status": "ok"
+    },
+    {
+      "N": 512,
+      "wall_s": 0.6484,
+      "time_per_step_ms": 8.105,
+      "lu_s": 0.21927969437092543,
+      "lu_per_step_ms": 2.740996179636568,
+      "lu_fraction": 0.33818583339131003,
+      "lu_count": 241,
+      "newton_mean": 2.0125,
+      "newton_max": 3,
+      "newton_fail": 0,
+      "area_rel_max": 1.1308922715877992e-15,
+      "status": "ok"
+    },
+    {
+      "N": 1024,
+      "wall_s": 1.0551,
+      "time_per_step_ms": 13.188749999999999,
+      "lu_s": 0.4672950031235814,
+      "lu_per_step_ms": 5.841187539044768,
+      "lu_fraction": 0.4428916719965704,
+      "lu_count": 241,
+      "newton_mean": 2.0125,
+      "newton_max": 3,
+      "newton_fail": 0,
+      "area_rel_max": 1.130870982860378e-15,
+      "status": "ok"
+    },
+    {
+      "N": 2048,
+      "wall_s": 1.9926,
+      "time_per_step_ms": 24.9075,
+      "lu_s": 0.9051747070625424,
+      "lu_per_step_ms": 11.31468383828178,
+      "lu_fraction": 0.45426814567025114,
+      "lu_count": 241,
+      "newton_mean": 2.0125,
+      "newton_max": 3,
+      "newton_fail": 0,
+      "area_rel_max": 1.130865660766188e-15,
+      "status": "ok"
+    }
+  ],
+  "slope_wall": 0.5809882323407988,
+  "slope_lu": 0.9325675139210421
+}

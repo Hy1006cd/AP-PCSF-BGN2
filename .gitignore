@@ -1,0 +1,15 @@
+# Submission archive (kept in the JCP package, not in the Git repository)
+JCP_Code_Archive.zip
+
+# Runtime outputs
+results/logs/
+results/figures_paper/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# OS/editor files
+.DS_Store
+Thumbs.db

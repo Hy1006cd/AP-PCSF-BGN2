@@ -1,0 +1,33 @@
+**Table 6.** E4/E7: energy and perimeter violations, mesh ratio, and regularization summary (E4: 36 configurations; E7: ellipse, $n=2$, $N=512$, $M=80$, $T=0.2$, with the $T=2$ stress run and the order test). D1-rev1 sets $\Psi_{\max}=2.0$; the $\Psi_{\max}=1.5$ control is reported.
+
+**A. E4 (36 configurations x 3 schemes)**
+
+| scheme | n | bounded/total | viol E | viol L (seq) | max Psi | flags |
+|---|---|---|---|---|---|---|
+| APB | 1 | 6/9 | 0 | -- | 2.00 | exp 3; sfail 0; fail 0 |
+| L | 1 | 9/9 | 0 | -- | 2.00 | exp 0; sfail 0; fail 0 |
+| BGN1-AGA | 1 | 9/9 | -- | 0 | 2.00 | exp 0; sfail 0; fail 0 |
+| APB | 2 | 7/9 | 0 | -- | 2.04 | exp 2; sfail 0; fail 0 |
+| L | 2 | 7/9 | 0 | -- | 3.39 | exp 2; sfail 0; fail 0 |
+| BGN1-AGA | 2 | 9/9 | -- | 0 | 2.00 | exp 0; sfail 0; fail 0 |
+| APB | 3 | 6/9 | 0 | -- | 2.00 | exp 3; sfail 0; fail 0 |
+| L | 3 | 1/9 | 0 | -- | 1.00 | exp 3; sfail 5; fail 0 |
+| BGN1-AGA | 3 | 9/9 | -- | 0 | 2.00 | exp 0; sfail 0; fail 0 |
+| APB | 4 | 6/9 | 0 | -- | 2.00 | exp 3; sfail 0; fail 0 |
+| L | 4 | 1/9 | 0 | -- | 1.00 | exp 3; sfail 5; fail 0 |
+| BGN1-AGA | 4 | 9/9 | -- | 0 | 2.00 | exp 0; sfail 0; fail 0 |
+
+> `bounded` = ok + stagnation + solver-level; `exp` = expected_fail (nonconvex flower); `sfail` = scheme_fail (L at n>=3); `fail` = unexpected.
+
+**B. E7 (ellipse, n=2, N=512)**
+
+| case | Psi^0 | Psi^M | Psi_max | reg calls | order fit |
+|---|---|---|---|---|---|
+| main_off | 2.000 | 1.352 | 2.000 | 0 | 2.07 |
+| main_on20 | 2.000 | 1.352 | 2.000 | 0 | 2.07 |
+| main_on15 | 2.000 | 1.804 | 2.000 | 79 | 1.05 |
+| stress_off | 2.000 | 2.792 | 2.792 | 0 | -- |
+| stress_on20 | 2.000 | 2.022 | 2.022 | 70 | -- |
+| stress_on15 | 2.000 | 1.559 | 2.000 | 199 | -- |
+
+> `main`: T=0.2, M=80; `stress`: T=2, M=200. `on20` = D1-rev1 threshold 2.0; `on15` = frozen control. Order fit at N=2048, M=20/40 (the M=80/160 points are floor-limited). The reg-off/on20 sequence is bitwise identical to the E1 APB n=2 runs, so 2.07 is the E1 fit, not an independent E7 measurement; the independent E7 order evidence is the on15 control (1.05).

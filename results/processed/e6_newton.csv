@@ -1,0 +1,4 @@
+name,scheme,shape,n,N,T,M,wall_s,newton_mean,newton_max,newton_fail,lu_total,area_rel_max,error_vs_APB,error_vs_ref
+e6_ellipse_n2_N2048_M80_APB,APB,ellipse,2,2048,0.2,80,1.495,2.01,3,0,161,1.131e-15,0.000e+00,1.442e-05
+e6_ellipse_n2_N2048_M80_L,L,ellipse,2,2048,0.2,80,0.484,0.04,3,0,82,9.406e-06,1.727e-04,1.733e-04
+e6_ellipse_n2_N2048_M80_BGN1-AGA,BGN1-AGA,ellipse,2,2048,0.2,80,1.489,2.02,3,0,162,6.191e-14,2.032e-03,2.021e-03

@@ -1,0 +1,59 @@
+**Table 5.** E3: relative area error, Newton and linear residuals, and condition-number estimate (ellipse, flower and circle; $n=1$–$4$; $N=256$, $M=320$, $T=1$). Panels: area error by scheme; APB final-step residuals; $n=1$ regression; flower BGN1-AGA baseline.
+
+**A. Area error**
+
+| shape | n | e_A APB | e_A L | e_A naive | flag |
+|---|---|---|---|---|---|
+| ellipse | 1 | 4.28e-14 | 5.31e-06 | 5.31e-06 |  |
+| ellipse | 2 | 2.04e-14 | 7.24e-05 | 2.72e-05 |  |
+| ellipse | 3 | 3.96e-15 | -- | 8.52e-05 | L:scheme_fail |
+| ellipse | 4 | 5.80e-15 | -- | 2.03e-04 | L:scheme_fail |
+| flower | 1 | -- | -- | -- | APB:expected_fail; L:expected_fail; naive:expected_fail |
+| flower | 2 | -- | -- | -- | APB:expected_fail; L:expected_fail; naive:expected_fail |
+| flower | 3 | -- | -- | -- | APB:expected_fail; L:expected_fail; naive:expected_fail |
+| flower | 4 | -- | -- | -- | APB:expected_fail; L:expected_fail; naive:expected_fail |
+| circle | 1 | 2.83e-16 | 2.83e-16 | 2.83e-16 |  |
+| circle | 2 | 3.58e-14* | 1.56e-15 | 1.70e-15 | APB:stag |
+| circle | 3 | 4.83e-12* | -- | 5.65e-16 | APB:stag; L:scheme_fail |
+| circle | 4 | 3.76e-12* | -- | 1.70e-15 | APB:stag; L:scheme_fail |
+
+> `*` = bounded run with Newton stagnation at the tolerance; `--` = failed run (see flag).
+
+**B. APB solver residuals (final step)**
+
+| shape | n | Newton res | linear res | cond_2(J) | e_A | status |
+|---|---|---|---|---|---|---|
+| ellipse | 1 | 8.70e-13 | 8.34e-27 | 9.76e+08 | 4.28e-14 | ok |
+| ellipse | 2 | 3.86e-14 | 1.23e-25 | 8.77e+08 | 2.04e-14 | ok |
+| ellipse | 3 | 9.39e-13 | 2.44e-26 | 8.64e+08 | 3.96e-15 | ok |
+| ellipse | 4 | 9.92e-13 | 4.09e-27 | 7.22e+08 | 5.80e-15 | ok |
+| flower | 1 | 2.69e-12 | 1.99e-28 | 1.17e+07 | 2.38e-13 | expected_fail |
+| flower | 2 | 1.01e+01 | 6.86e-28 | 1.63e+07 | 5.91e-03 | expected_fail |
+| flower | 3 | nan | nan | nan | nan | expected_fail |
+| flower | 4 | nan | nan | nan | nan | expected_fail |
+| circle | 1 | 1.66e-13 | 1.66e-17 | 6.86e+17 | 2.83e-16 | ok |
+| circle | 2 | 2.09e-12 | 4.18e-18 | 2.79e+17 | 3.58e-14 | ok_stagnation |
+| circle | 3 | 5.04e-10 | 5.14e-21 | 1.35e+15 | 4.83e-12 | ok_stagnation |
+| circle | 4 | 6.03e-11 | 1.26e-17 | 3.33e+17 | 3.76e-12 | ok_stagnation |
+
+**C. $n=1$ regression (ellipse, $T=0.25$)**
+
+| N | M | d_M(APB,L) | relative area difference |
+|---|---|---|---|
+| 2048 | 20 | 4.20e-05 | 2.21e-06 |
+| 2048 | 40 | 1.32e-05 | 7.76e-07 |
+| 2048 | 80 | 6.47e-06 | 2.61e-07 |
+| 2048 | 160 | 5.05e-06 | 1.05e-07 |
+| 512 | 20 | 9.42e-05 | 2.96e-06 |
+| 512 | 40 | 8.61e-05 | 1.49e-06 |
+| 512 | 80 | 7.79e-05 | 8.17e-07 |
+| 512 | 160 | 8.82e-05 | 3.17e-07 |
+
+**D. Flower baseline (BGN1-AGA)**
+
+| n | e_A | Psi^M | Newton fail |
+|---|---|---|---|
+| 1 | 1.19e-14 | 1.269 | 0 |
+| 2 | 4.11e-16 | 1.352 | 0 |
+| 3 | 4.11e-16 | 1.390 | 0 |
+| 4 | 2.74e-16 | 1.408 | 0 |

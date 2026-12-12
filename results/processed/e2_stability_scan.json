@@ -1,0 +1,244 @@
+{
+  "config": {
+    "Ms": [
+      2560,
+      512,
+      448,
+      384,
+      320,
+      256
+    ],
+    "Ns": [
+      64,
+      256,
+      512
+    ],
+    "n": 2
+  },
+  "rows": [
+    {
+      "name": "e2_scan_n2_N64_M2560_sp",
+      "N": 64,
+      "M": 2560,
+      "n": 2,
+      "tau": 7.8125e-05,
+      "status": "fail",
+      "failure_flags": [
+        "F_MESH"
+      ],
+      "reason": "RuntimeError: Factor is exactly singular"
+    },
+    {
+      "name": "e2_scan_n2_N256_M2560_sp",
+      "N": 256,
+      "M": 2560,
+      "n": 2,
+      "tau": 7.8125e-05,
+      "status": "fail",
+      "failure_flags": [
+        "F_MESH"
+      ],
+      "reason": "RuntimeError: Factor is exactly singular"
+    },
+    {
+      "name": "e2_scan_n2_N512_M2560_sp",
+      "N": 512,
+      "M": 2560,
+      "n": 2,
+      "tau": 7.8125e-05,
+      "status": "fail",
+      "failure_flags": [
+        "F_MESH"
+      ],
+      "reason": "RuntimeError: Factor is exactly singular"
+    },
+    {
+      "name": "e2_scan_n2_N64_M512_sp",
+      "N": 64,
+      "M": 512,
+      "n": 2,
+      "tau": 0.000390625,
+      "status": "ok",
+      "failure_flags": [],
+      "area_rel_max": 5.804997964716112e-15,
+      "newton_fail": 0,
+      "mesh_ratio_max": 1.9910159295155974
+    },
+    {
+      "name": "e2_scan_n2_N256_M512_sp",
+      "N": 256,
+      "M": 512,
+      "n": 2,
+      "tau": 0.000390625,
+      "status": "fail",
+      "failure_flags": [
+        "F_NEWTON",
+        "F_MESH",
+        "F_SELF"
+      ],
+      "area_rel_max": 307042890.7189123,
+      "newton_fail": 109,
+      "mesh_ratio_max": 2423.3306204520545
+    },
+    {
+      "name": "e2_scan_n2_N512_M512_sp",
+      "N": 512,
+      "M": 512,
+      "n": 2,
+      "tau": 0.000390625,
+      "status": "ok",
+      "failure_flags": [],
+      "area_rel_max": 5.654461357938996e-16,
+      "newton_fail": 0,
+      "mesh_ratio_max": 1.9998588269105562
+    },
+    {
+      "name": "e2_scan_n2_N64_M448_sp",
+      "N": 64,
+      "M": 448,
+      "n": 2,
+      "tau": 0.00044642857142857147,
+      "status": "ok",
+      "failure_flags": [],
+      "area_rel_max": 1.0052557451093755e-14,
+      "newton_fail": 0,
+      "mesh_ratio_max": 1.9910159295155974
+    },
+    {
+      "name": "e2_scan_n2_N256_M448_sp",
+      "N": 256,
+      "M": 448,
+      "n": 2,
+      "tau": 0.00044642857142857147,
+      "status": "fail",
+      "failure_flags": [
+        "F_NEWTON"
+      ],
+      "area_rel_max": 1.9958816011316343e-06,
+      "newton_fail": 18,
+      "mesh_ratio_max": 1.9994354603863096
+    },
+    {
+      "name": "e2_scan_n2_N512_M448_sp",
+      "N": 512,
+      "M": 448,
+      "n": 2,
+      "tau": 0.00044642857142857147,
+      "status": "ok",
+      "failure_flags": [],
+      "area_rel_max": 5.654461357938996e-16,
+      "newton_fail": 0,
+      "mesh_ratio_max": 1.9998588269105562
+    },
+    {
+      "name": "e2_scan_n2_N64_M384_sp",
+      "N": 64,
+      "M": 384,
+      "n": 2,
+      "tau": 0.0005208333333333333,
+      "status": "ok",
+      "failure_flags": [],
+      "area_rel_max": 1.2742678459132928e-15,
+      "newton_fail": 0,
+      "mesh_ratio_max": 1.9910159295155974
+    },
+    {
+      "name": "e2_scan_n2_N256_M384_sp",
+      "N": 256,
+      "M": 384,
+      "n": 2,
+      "tau": 0.0005208333333333333,
+      "status": "fail",
+      "failure_flags": [
+        "F_NEWTON"
+      ],
+      "area_rel_max": 2.0482001295483237e-11,
+      "newton_fail": 1,
+      "mesh_ratio_max": 1.9994354603863096
+    },
+    {
+      "name": "e2_scan_n2_N512_M384_sp",
+      "N": 512,
+      "M": 384,
+      "n": 2,
+      "tau": 0.0005208333333333333,
+      "status": "ok",
+      "failure_flags": [],
+      "area_rel_max": 5.654461357938996e-16,
+      "newton_fail": 0,
+      "mesh_ratio_max": 1.9998588269105562
+    },
+    {
+      "name": "e2_scan_n2_N64_M320_sp",
+      "N": 64,
+      "M": 320,
+      "n": 2,
+      "tau": 0.000625,
+      "status": "ok",
+      "failure_flags": [],
+      "area_rel_max": 1.4158531621258809e-15,
+      "newton_fail": 0,
+      "mesh_ratio_max": 1.9910159295155974
+    },
+    {
+      "name": "e2_scan_n2_N256_M320_sp",
+      "N": 256,
+      "M": 320,
+      "n": 2,
+      "tau": 0.000625,
+      "status": "ok",
+      "failure_flags": [],
+      "area_rel_max": 2.8274435802710156e-16,
+      "newton_fail": 0,
+      "mesh_ratio_max": 1.9994354603863096
+    },
+    {
+      "name": "e2_scan_n2_N512_M320_sp",
+      "N": 512,
+      "M": 320,
+      "n": 2,
+      "tau": 0.000625,
+      "status": "ok",
+      "failure_flags": [],
+      "area_rel_max": 5.654461357938996e-16,
+      "newton_fail": 0,
+      "mesh_ratio_max": 1.9998588269105562
+    },
+    {
+      "name": "e2_scan_n2_N64_M256_sp",
+      "N": 64,
+      "M": 256,
+      "n": 2,
+      "tau": 0.00078125,
+      "status": "ok",
+      "failure_flags": [],
+      "area_rel_max": 1.557438478338469e-15,
+      "newton_fail": 0,
+      "mesh_ratio_max": 1.9910159295155974
+    },
+    {
+      "name": "e2_scan_n2_N256_M256_sp",
+      "N": 256,
+      "M": 256,
+      "n": 2,
+      "tau": 0.00078125,
+      "status": "ok",
+      "failure_flags": [],
+      "area_rel_max": 5.654887160542031e-16,
+      "newton_fail": 0,
+      "mesh_ratio_max": 1.9994354603863096
+    },
+    {
+      "name": "e2_scan_n2_N512_M256_sp",
+      "N": 512,
+      "M": 256,
+      "n": 2,
+      "tau": 0.00078125,
+      "status": "ok",
+      "failure_flags": [],
+      "area_rel_max": 7.068076697423745e-16,
+      "newton_fail": 0,
+      "mesh_ratio_max": 1.9998588269105562
+    }
+  ]
+}

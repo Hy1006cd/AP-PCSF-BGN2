@@ -1,0 +1,14 @@
+**Table 7.** E5: final roundness, equilibrium radius, relative area error, and regularization calls (ellipse: $M=200$, $T=2$; flower: $M=500$, $T=5$; $N=512$). The ellipse uses the D1-rev2 safety net $\Psi_{\max}=2.0$ and is a mixed APB-BGN2/D1 format (APB steps 129/77/53 for $n=2/3/4$); $n=1$ is marginal. The largest ellipse $e_A$ is $3.17\times10^{-14}$.
+
+| shape | scheme | variant | n | roundness | R_inf | R_inf rel | rdev | e_A | reg calls | status |
+|---|---|---|---|---|---|---|---|---|---|---|
+| ellipse | APB | plain | 1 | 0.999493 | 1.410176 | 2.85e-03 | 1.82e-02 | 5.63e-11 | 0 | marginal |
+| flower | BGN1-AGA | plain | 1 | 0.999987 | 2.030965 | 1.29e-05 | 1.29e-05 | 2.04e-11 | 0 | ok |
+| ellipse | APB | plain | 2 | 0.999941 | 1.412836 | 9.62e-04 | 5.39e-03 | 2.83e-14 | 70 | ok |
+| flower | BGN1-AGA | g | 2 | 0.999987 | 2.030965 | 1.30e-05 | 1.30e-05 | 3.26e-11 | 0 | ok |
+| ellipse | APB | plain | 3 | 0.999958 | 1.413276 | 6.51e-04 | 4.21e-03 | 3.17e-14 | 122 | ok |
+| flower | BGN1-AGA | plain | 3 | 0.999987 | 2.030965 | 1.30e-05 | 1.31e-05 | 1.31e-11 | 0 | ok |
+| ellipse | APB | plain | 4 | 0.999942 | 1.413072 | 7.95e-04 | 5.34e-03 | 4.10e-15 | 146 | ok |
+| flower | BGN1-AGA | g | 4 | 0.999987 | 2.030965 | 1.31e-05 | 1.31e-05 | 1.84e-11 | 0 | ok |
+
+> Ellipse uses APB-BGN2 with the D1-rev2 safety net $\Psi_{\max}=2.0$; $n=1$ is the AP-CSF regression and is reported as `marginal` (roundness $0.999493<0.9995$, $R_{\rm inf}$ deviation $2.85\times10^{-3}>10^{-3}$). Of the 199 regularizable steps, the APB step counts are 129/77/53 (64.8%/38.7%/26.6%) for $n=2/3/4$, so $n=2$ is APB-dominated while $n=3,4$ are BGN1-AGA-dominated mixed runs. Flower uses BGN1-AGA (sign-preserving $g$ for even $n$), first order.

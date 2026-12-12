@@ -1,0 +1,241 @@
+{
+  "config": {
+    "Ns": [
+      512,
+      1024
+    ],
+    "Ms": [
+      5,
+      10,
+      20,
+      40,
+      80,
+      160
+    ],
+    "M_ref": 640
+  },
+  "results": [
+    {
+      "N": 512,
+      "ref": {
+        "name": "e1_floor_ref_N512_M640_sp",
+        "shape": "ellipse",
+        "N": 512,
+        "T": 0.2,
+        "M": 640,
+        "tau": 0.0003125,
+        "n": 2,
+        "scheme": "sp",
+        "regularization": false,
+        "mesh_threshold": 1.5,
+        "sign_preserving": false,
+        "damping": 0.0,
+        "theta_alpha": 0.0,
+        "newton_maxit": 20,
+        "newton_tol": 1e-12,
+        "area_projection": false,
+        "strict": false,
+        "homotopy": false,
+        "wall_s": 3.9045,
+        "area_rel_max": 2.4455545373086156e-14,
+        "newton_mean": 1.98125,
+        "newton_max": 2,
+        "newton_fail": 0,
+        "lu_total": 1268,
+        "reg_calls": 0,
+        "perimeter_first": 9.688387426371452,
+        "perimeter_last": 9.224377468164548,
+        "mesh_ratio_max": 1.9998588269105562,
+        "self_intersection_monitor": true,
+        "min_nonadjacent_distance_min": 0.012272462309984977,
+        "self_intersection_any": false,
+        "status": "ok",
+        "code_version": "5f0a7d06d84f",
+        "date": "2026-11-07 16:52:00",
+        "reference_of": "E1_floor",
+        "reference_level": "R1"
+      },
+      "rows": [
+        {
+          "name": "e1_floor_N512_M5_sp",
+          "N": 512,
+          "M": 5,
+          "tau": 0.04,
+          "manifold": 0.0040635051358674235,
+          "hausdorff": 0.0007557276120099016,
+          "status": "ok",
+          "failure_flags": []
+        },
+        {
+          "name": "e1_floor_N512_M10_sp",
+          "N": 512,
+          "M": 10,
+          "tau": 0.02,
+          "manifold": 0.0010744410672075993,
+          "hausdorff": 0.0003988025820601741,
+          "status": "ok",
+          "failure_flags": []
+        },
+        {
+          "name": "e1_floor_N512_M20_sp",
+          "N": 512,
+          "M": 20,
+          "tau": 0.01,
+          "manifold": 0.0002615982116644372,
+          "hausdorff": 0.00010669024798170987,
+          "status": "ok",
+          "failure_flags": []
+        },
+        {
+          "name": "e1_floor_N512_M40_sp",
+          "N": 512,
+          "M": 40,
+          "tau": 0.005,
+          "manifold": 0.00010673719810605554,
+          "hausdorff": 5.461900706980449e-05,
+          "status": "ok",
+          "failure_flags": []
+        },
+        {
+          "name": "e1_floor_N512_M80_sp",
+          "N": 512,
+          "M": 80,
+          "tau": 0.0025,
+          "manifold": 0.00010343317471192772,
+          "hausdorff": 4.8189733579898347e-05,
+          "status": "ok",
+          "failure_flags": []
+        },
+        {
+          "name": "e1_floor_N512_M160_sp",
+          "N": 512,
+          "M": 160,
+          "tau": 0.00125,
+          "manifold": 9.453697429544458e-05,
+          "hausdorff": 4.750542883769123e-05,
+          "status": "ok",
+          "failure_flags": []
+        }
+      ],
+      "orders": [
+        1.9191383641698667,
+        2.0381617700735344,
+        1.2932896327128864,
+        0.04536406193491735,
+        0.12974838733159327
+      ],
+      "plateau": 9.453697429544458e-05
+    },
+    {
+      "N": 1024,
+      "ref": {
+        "name": "e1_floor_ref_N1024_M640_sp",
+        "shape": "ellipse",
+        "N": 1024,
+        "T": 0.2,
+        "M": 640,
+        "tau": 0.0003125,
+        "n": 2,
+        "scheme": "sp",
+        "regularization": false,
+        "mesh_threshold": 1.5,
+        "sign_preserving": false,
+        "damping": 0.0,
+        "theta_alpha": 0.0,
+        "newton_maxit": 20,
+        "newton_tol": 1e-12,
+        "area_projection": false,
+        "strict": false,
+        "homotopy": false,
+        "wall_s": 5.7194,
+        "area_rel_max": 1.0952485469002761e-12,
+        "newton_mean": 1.9515625,
+        "newton_max": 3,
+        "newton_fail": 0,
+        "lu_total": 1249,
+        "reg_calls": 0,
+        "perimeter_first": 9.688433021982163,
+        "perimeter_last": 9.22443034977754,
+        "mesh_ratio_max": 1.9999647043400617,
+        "self_intersection_monitor": true,
+        "min_nonadjacent_distance_min": 0.006136000155448998,
+        "self_intersection_any": false,
+        "status": "ok",
+        "code_version": "5f0a7d06d84f",
+        "date": "2026-11-07 16:52:08",
+        "reference_of": "E1_floor",
+        "reference_level": "R1"
+      },
+      "rows": [
+        {
+          "name": "e1_floor_N1024_M5_sp",
+          "N": 1024,
+          "M": 5,
+          "tau": 0.04,
+          "manifold": 0.004029367968471555,
+          "hausdorff": 0.0007261283637126321,
+          "status": "ok",
+          "failure_flags": []
+        },
+        {
+          "name": "e1_floor_N1024_M10_sp",
+          "N": 1024,
+          "M": 10,
+          "tau": 0.02,
+          "manifold": 0.0010828626814350613,
+          "hausdorff": 0.0003772996566530729,
+          "status": "ok",
+          "failure_flags": []
+        },
+        {
+          "name": "e1_floor_N1024_M20_sp",
+          "N": 1024,
+          "M": 20,
+          "tau": 0.01,
+          "manifold": 0.0002582990792795085,
+          "hausdorff": 8.189011578387303e-05,
+          "status": "ok",
+          "failure_flags": []
+        },
+        {
+          "name": "e1_floor_N1024_M40_sp",
+          "N": 1024,
+          "M": 40,
+          "tau": 0.005,
+          "manifold": 5.777819639915981e-05,
+          "hausdorff": 2.66448348276749e-05,
+          "status": "ok",
+          "failure_flags": []
+        },
+        {
+          "name": "e1_floor_N1024_M80_sp",
+          "N": 1024,
+          "M": 80,
+          "tau": 0.0025,
+          "manifold": 2.7829208349914064e-05,
+          "hausdorff": 1.3477706276216532e-05,
+          "status": "ok",
+          "failure_flags": []
+        },
+        {
+          "name": "e1_floor_N1024_M160_sp",
+          "N": 1024,
+          "M": 160,
+          "tau": 0.00125,
+          "manifold": 2.8457245303385124e-05,
+          "hausdorff": 1.3106202692325473e-05,
+          "status": "ok",
+          "failure_flags": []
+        }
+      ],
+      "orders": [
+        1.8957032553827202,
+        2.0677358993738446,
+        2.160445426270606,
+        1.053925300229149,
+        -0.03219614466407946
+      ],
+      "plateau": 2.7829208349914064e-05
+    }
+  ]
+}

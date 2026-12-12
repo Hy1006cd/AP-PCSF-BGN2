@@ -1,0 +1,16 @@
+name,block,scheme,n,variant,regularization,threshold,status,failure_class,failure_mode,failure_onset,failure_flags,first_fail_step,first_mesh_step,first_self_step,Psi_initial,Psi_final,Psi_max,area_rel_max,newton_fail,kmin_final,reg_calls,wall_s,reason
+E7b_APB_n2_plain,matrix,APB,2,plain,False,,expected_fail,model+format,lin_singular,newton_divergence,F_LINALG;F_MESH;F_NEWTON;F_SELF,1,2,1,1.0097,1.838e+51,1.838e+51,4.800e+98,45,-1.706e+33,0,3.743,mode=lin_singular; RuntimeError: Factor is exactly singular; first_newton_fail=1; first_mesh>10=2; Psi_max=1.84e+51; area_rel=4.8e+98
+E7b_BGN1AGA_n2_plain,matrix,BGN1AGA,2,plain,False,,expected_fail,model,newton_divergence,newton_divergence,F_MESH;F_NEWTON;F_SELF,2,41,8,1.0097,33.9,188.9,6.597e-01,77,-10.93,0,5.560,mode=newton_divergence; first_newton_fail=2; first_mesh>10=41; Psi_max=189; area_rel=0.66
+E7b_APB_n2_g,matrix,APB,2,g,False,,expected_fail,format,mesh_blowup,mesh_blowup,F_MESH;F_SELF,None,19,24,1.0097,247.1,6625,8.225e-16,0,-2.022,0,0.924,mode=mesh_blowup; first_newton_fail=None; first_mesh>10=19; Psi_max=6.63e+03; area_rel=8.23e-16
+E7b_BGN1AGA_n2_g,matrix,BGN1AGA,2,g,False,,ok,,,,,None,None,None,1.0097,1.396,1.396,2.742e-16,0,0.09868,0,1.099,
+E7b_APB_n3_plain,matrix,APB,3,plain,False,,expected_fail,format,newton_divergence,mesh_blowup,F_MESH;F_NEWTON;F_SELF,67,8,10,1.0097,238.2,3306,5.835e+10,14,-85.3,0,3.371,mode=newton_divergence; first_newton_fail=67; first_mesh>10=8; Psi_max=3.31e+03; area_rel=5.83e+10
+E7b_BGN1AGA_n3_plain,matrix,BGN1AGA,3,plain,False,,ok,,,,,None,None,None,1.0097,1.433,1.433,2.742e-16,0,-0.1527,0,1.187,
+E7b_APB_n3_g,matrix,APB,3,g,False,,expected_fail,format,newton_divergence,mesh_blowup,F_MESH;F_NEWTON;F_SELF,67,8,10,1.0097,290.2,2658,5.572e+10,13,-11.56,0,3.278,mode=newton_divergence; first_newton_fail=67; first_mesh>10=8; Psi_max=2.66e+03; area_rel=5.57e+10
+E7b_BGN1AGA_n3_g,matrix,BGN1AGA,3,g,False,,ok,,,,,None,None,None,1.0097,1.433,1.433,2.742e-16,0,-0.1527,0,1.186,
+E7b_APB_n4_plain,matrix,APB,4,plain,False,,expected_fail,model+format,lin_singular,mesh_blowup,F_LINALG;F_MESH;F_NEWTON;F_SELF,1,1,1,1.0097,1.062e+53,1.062e+53,1.218e+112,22,-2.597e+36,0,2.100,mode=lin_singular; RuntimeError: Factor is exactly singular; first_newton_fail=1; first_mesh>10=1; Psi_max=1.06e+53; area_rel=1.22e+112
+E7b_BGN1AGA_n4_plain,matrix,BGN1AGA,4,plain,False,,expected_fail,model,newton_divergence,newton_divergence,F_MESH;F_NEWTON;F_SELF,1,70,52,1.0097,13.37,13.37,6.242e-02,80,-3.437,0,5.942,mode=newton_divergence; first_newton_fail=1; first_mesh>10=70; Psi_max=13.4; area_rel=0.0624
+E7b_APB_n4_g,matrix,APB,4,g,False,,expected_fail,format,lin_singular,mesh_blowup,F_LINALG;F_MESH;F_NEWTON;F_SELF,31,6,7,1.0097,9.715e+08,9.715e+08,8.446e+39,7,-1.951e+08,0,1.477,mode=lin_singular; RuntimeError: Factor is exactly singular; first_newton_fail=31; first_mesh>10=6; Psi_max=9.71e+08; area_rel=8.45e+39
+E7b_BGN1AGA_n4_g,matrix,BGN1AGA,4,g,False,,ok,,,,,None,None,None,1.0097,1.451,1.451,2.742e-16,0,-0.2764,0,1.233,
+E7b_APB_n2_g_reg20,remedy,APB,2,g,True,2,ok,,,,,None,None,None,1.0097,2.4,2.412,4.113e-16,0,0.1164,74,0.628,
+E7b_APB_n3_g_reg20,remedy,APB,3,g,True,2,ok,,,,,None,None,None,1.0097,2.115,2.128,5.483e-16,0,-0.1476,77,0.633,
+E7b_APB_n4_g_reg20,remedy,APB,4,g,True,2,ok,,,,,None,None,None,1.0097,3.095,3.14,9.596e-16,0,-0.2623,77,0.627,

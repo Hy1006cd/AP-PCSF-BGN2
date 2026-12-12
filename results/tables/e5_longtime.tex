@@ -1,0 +1,19 @@
+\begin{table}[t]
+\centering
+\caption{E5: long-time behavior.}
+\label{tab:e5}
+\begin{tabular}{lrrrrrrrrrr}
+\toprule
+shape & scheme & variant & n & roundness & R_inf & R_inf rel & rdev & e_A & reg calls & status \\
+\midrule
+ellipse & APB & plain & 1 & 0.999493 & 1.410176 & 2.85e-03 & 1.82e-02 & 5.63e-11 & 0 & marginal \\
+flower & BGN1-AGA & plain & 1 & 0.999987 & 2.030965 & 1.29e-05 & 1.29e-05 & 2.04e-11 & 0 & ok \\
+ellipse & APB & plain & 2 & 0.999941 & 1.412836 & 9.62e-04 & 5.39e-03 & 2.83e-14 & 70 & ok \\
+flower & BGN1-AGA & g & 2 & 0.999987 & 2.030965 & 1.30e-05 & 1.30e-05 & 3.26e-11 & 0 & ok \\
+ellipse & APB & plain & 3 & 0.999958 & 1.413276 & 6.51e-04 & 4.21e-03 & 3.17e-14 & 122 & ok \\
+flower & BGN1-AGA & plain & 3 & 0.999987 & 2.030965 & 1.30e-05 & 1.31e-05 & 1.31e-11 & 0 & ok \\
+ellipse & APB & plain & 4 & 0.999942 & 1.413072 & 7.95e-04 & 5.34e-03 & 4.10e-15 & 146 & ok \\
+flower & BGN1-AGA & g & 4 & 0.999987 & 2.030965 & 1.31e-05 & 1.31e-05 & 1.84e-11 & 0 & ok \\
+\bottomrule
+\end{tabular}
+\end{table}

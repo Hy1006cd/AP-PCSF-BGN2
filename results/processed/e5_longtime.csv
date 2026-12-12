@@ -1,0 +1,17 @@
+name,shape,scheme,n,variant,N,T,M,regularization,mesh_threshold,circularity,R_area,R_inf,R_inf_rel,rdev,area_rel_max,reg_calls,Psi_final,newton_fail,status
+e5_ellipse_n1_N512_M200_APB_thr2,ellipse,APB,1,plain,512,2.0,200,True,2,0.999493,1.414196,1.410176,2.851e-03,1.822e-02,5.633e-11,0,1.877,0,marginal
+e5_flower_n1_N512_M500_BGN1AGA,flower,BGN1-AGA,1,plain,512,5.0,500,False,,0.999987,2.030939,2.030965,1.286e-05,1.289e-05,2.037e-11,0,1.318,0,ok
+e5_ellipse_n2_N512_M200_APB_thr2,ellipse,APB,2,plain,512,2.0,200,True,2,0.999941,1.414196,1.412836,9.623e-04,5.387e-03,2.827e-14,70,2.022,0,ok
+e5_flower_n2_N512_M500_BGN1AGA_g,flower,BGN1-AGA,2,g,512,5.0,500,False,,0.999987,2.030939,2.030965,1.298e-05,1.302e-05,3.259e-11,0,1.393,0,ok
+e5_ellipse_n3_N512_M200_APB_thr2,ellipse,APB,3,plain,512,2.0,200,True,2,0.999958,1.414196,1.413276,6.509e-04,4.212e-03,3.166e-14,122,2.048,0,ok
+e5_flower_n3_N512_M500_BGN1AGA,flower,BGN1-AGA,3,plain,512,5.0,500,False,,0.999987,2.030939,2.030965,1.304e-05,1.308e-05,1.313e-11,0,1.426,0,ok
+e5_ellipse_n4_N512_M200_APB_thr2,ellipse,APB,4,plain,512,2.0,200,True,2,0.999942,1.414196,1.413072,7.951e-04,5.338e-03,4.099e-15,146,2.066,0,ok
+e5_flower_n4_N512_M500_BGN1AGA_g,flower,BGN1-AGA,4,g,512,5.0,500,False,,0.999987,2.030939,2.030965,1.306e-05,1.311e-05,1.845e-11,0,1.443,0,ok
+e5_ellipse_n1_N512_M200_APB_thr1.5,ellipse,APB,1,plain,512,2.0,200,True,1.5,0.999480,1.414196,1.417083,2.037e-03,1.848e-02,2.513e-13,199,1.585,0,marginal
+e5_ellipse_n2_N512_M200_APB_thr1.5,ellipse,APB,2,plain,512,2.0,200,True,1.5,0.999942,1.414196,1.415011,5.759e-04,5.490e-03,1.469e-12,199,1.559,0,ok
+e5_ellipse_n3_N512_M200_APB_thr1.5,ellipse,APB,3,plain,512,2.0,200,True,1.5,0.999959,1.414196,1.414820,4.411e-04,4.274e-03,7.038e-13,199,1.548,0,ok
+e5_ellipse_n4_N512_M200_APB_thr1.5,ellipse,APB,4,plain,512,2.0,200,True,1.5,0.999943,1.414196,1.414974,5.500e-04,5.417e-03,2.290e-14,199,1.540,0,ok
+e5_ellipse_n1_N512_M200_APB_off,ellipse,APB,1,plain,512,2.0,200,False,,0.999493,1.414196,1.410176,2.851e-03,1.822e-02,5.633e-11,0,1.877,0,marginal
+e5_ellipse_n2_N512_M200_APB_off,ellipse,APB,2,plain,512,2.0,200,False,,0.999938,1.414196,1.412168,1.436e-03,5.332e-03,2.827e-14,0,2.792,0,fail
+e5_ellipse_n3_N512_M200_APB_off,ellipse,APB,3,plain,512,2.0,200,False,,0.999947,1.414196,1.411995,1.559e-03,4.135e-03,2.543e-13,0,4.090,0,fail
+e5_ellipse_n4_N512_M200_APB_off,ellipse,APB,4,plain,512,2.0,200,False,,0.999915,1.414196,1.410482,2.633e-03,5.249e-03,4.099e-15,0,9.806,0,fail
