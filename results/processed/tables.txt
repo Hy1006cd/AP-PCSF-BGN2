@@ -265,18 +265,18 @@
 
 ### E8 Verification (Table C.1)
 
-**Table C.1.** Verification of the implementation (E8): area and energy identities, Jacobian finite differences, multiplier, $n=1$ regression, startup area, and regularization area (D1 BGN1-AGA). Acceptance thresholds: area $10^{-11}$, energy $10^{-10}$, Jacobian $10^{-6}$ (relative), multiplier $10^{-12}$, $n=1$ regression $10^{-6}$, startup $10^{-11}$, regularization $10^{-11}$. The $n=1$ block has two rows: the JST single-step regression and the SP--L area difference; all 12 tests are run.
+**Table C.1.** Verification of the implementation (E8): area and energy identities, Jacobian finite differences, multiplier, $n=1$ regression, startup area, and regularization area (BGN1-AGA). Acceptance thresholds: area $10^{-11}$, energy $10^{-10}$, Jacobian $10^{-6}$ (relative), multiplier $10^{-12}$, $n=1$ regression $10^{-6}$, startup $10^{-11}$, regularization $10^{-11}$. The $n=1$ block has two rows: the JST single-step regression and the SP--L area difference; all 12 tests are run.
 
 | quantity | observed | threshold | result |
 |---|---|---|---|
-| area identity | 2.07e-15 | $10^{-11}$ | PASS |
-| energy identity | 1.23e-12 | $10^{-10}$ | PASS |
+| nodal area identity (absolute) | 1.80e-15 | $10^{-11}$ | PASS |
+| energy identity (absolute) | 1.23e-12 | $10^{-10}$ | PASS |
 | Jacobian finite difference (relative) | 5.69e-11 | $10^{-6}$ | PASS |
 | multiplier (mean annihilation) | 1.11e-15 | $10^{-12}$ | PASS |
-| $n=1$ JST single-step ($dX$) | 1.13e-14 | $10^{-6}$ | PASS |
+| $n=1$ JST single-step ($dX$, max nodal) | 1.13e-14 | $10^{-6}$ | PASS |
 | $n=1$ SP--L area difference ($M=80$) | 2.61e-07 | $10^{-6}$ | PASS |
-| startup area (BGN1-AGA) | 8.88e-16 | $10^{-11}$ | PASS |
-| regularization area (D1) | 2.42e-12 | $10^{-11}$ | PASS |
+| startup area (BGN1-AGA, absolute) | 8.88e-16 | $10^{-11}$ | PASS |
+| regularization area (BGN1-AGA, absolute) | 2.42e-12 | $10^{-11}$ | PASS |
 | test suite | 12/12 | 12/12 | PASS |
 
 > Observed values are from `results/logs/tests.txt` and `e8_regression.json`; they are not thresholds. E8 verifies the implementation, not convergence.

@@ -12,7 +12,7 @@ Additional sub-studies:
     area-error slope and the O(h^2) spatial floor;
   * regression: ellipse, n=1, N=2048, T=0.25, M=20..160, APB vs L; the
     difference is the time-average O(tau^2) plus the spatial-pairing
-    O(h^2) offset (P1-1), not a bug.
+    O(h^2) offset, not a bug.
 
 Every run records the final Newton/linear residual and a dense
 condition-number estimate of the final Jacobian (D10).

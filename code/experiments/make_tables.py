@@ -448,24 +448,25 @@ def main():
 
         last = d['rows'][-1] if d.get('rows') else {}
         rows = [
-            ['area identity', _f(obs.get('area_identity')), '$10^{-11}$',
-             _p(obs.get('area_identity'), 1e-11)],
-            ['energy identity', _f(obs.get('energy_identity')), '$10^{-10}$',
-             _p(obs.get('energy_identity'), 1e-10)],
+            ['nodal area identity (absolute)', _f(obs.get('area_identity')),
+             '$10^{-11}$', _p(obs.get('area_identity'), 1e-11)],
+            ['energy identity (absolute)', _f(obs.get('energy_identity')),
+             '$10^{-10}$', _p(obs.get('energy_identity'), 1e-10)],
             ['Jacobian finite difference (relative)',
              _f(obs.get('jacobian')), '$10^{-6}$',
              _p(obs.get('jacobian'), 1e-6)],
             ['multiplier (mean annihilation)', _f(obs.get('multiplier')),
              '$10^{-12}$', _p(obs.get('multiplier'), 1e-12)],
-            ['$n=1$ JST single-step ($dX$)', _f(obs.get('n1_jst')),
-             '$10^{-6}$', _p(obs.get('n1_jst'), 1e-6)],
+            ['$n=1$ JST single-step ($dX$, max nodal)',
+             _f(obs.get('n1_jst')), '$10^{-6}$', _p(obs.get('n1_jst'), 1e-6)],
             ['$n=1$ SP--L area difference ($M=80$)',
              _f(last.get('area_diff')), '$10^{-6}$',
              _p(last.get('area_diff'), 1e-6)],
-            ['startup area (BGN1-AGA)', _f(obs.get('startup')),
+            ['startup area (BGN1-AGA, absolute)', _f(obs.get('startup')),
              '$10^{-11}$', _p(obs.get('startup'), 1e-11)],
-            ['regularization area (D1)', _f(obs.get('regularization')),
-             '$10^{-11}$', _p(obs.get('regularization'), 1e-11)],
+            ['regularization area (BGN1-AGA, absolute)',
+             _f(obs.get('regularization')), '$10^{-11}$',
+             _p(obs.get('regularization'), 1e-11)],
             ['test suite', f"{sum(t['pass_'] for t in d['tests'])}"
              f"/{len(d['tests'])}", '12/12',
              'PASS' if all(t['pass_'] for t in d['tests']) else 'FAIL'],
@@ -474,7 +475,7 @@ def main():
         md = ['**Table C.1.** Verification of the implementation (E8): area '
               'and energy identities, Jacobian finite differences, '
               'multiplier, $n=1$ regression, startup area, and '
-              'regularization area (D1 BGN1-AGA). Acceptance thresholds: '
+              'regularization area (BGN1-AGA). Acceptance thresholds: '
               'area $10^{-11}$, energy $10^{-10}$, Jacobian $10^{-6}$ '
               '(relative), multiplier $10^{-12}$, $n=1$ regression '
               '$10^{-6}$, startup $10^{-11}$, regularization $10^{-11}$. '

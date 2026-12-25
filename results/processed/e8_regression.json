@@ -63,7 +63,7 @@
     }
   ],
   "observations": {
-    "area_identity": 2.068e-15,
+    "area_identity": 1.797e-15,
     "energy_identity": 1.227e-12,
     "jacobian": 5.694e-11,
     "multiplier": 1.11e-15,

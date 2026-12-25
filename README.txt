@@ -46,7 +46,7 @@ The results in the manuscript were obtained with
 
 ```text
 AMD Ryzen 7 5700X, 8 cores/16 threads, 3.4 GHz, 32 GB RAM
-Windows 10 Enterprise 23H2, build 22631.5624
+Windows 11 Enterprise 23H2, build 22631.5624
 Python 3.13.12
 NumPy 2.4.4
 SciPy 1.17.1
@@ -106,23 +106,44 @@ The figure script writes `results/figures_paper/fig1_area_energy.pdf` and
 `.png`, and similarly for Figures 2-6. It uses only the selected NPZ files in
 `results/raw/` and `data/archive/`.
 
-## Additional revision checks
+## Additional targeted checks
 
-The `experiments/v13_c*.py` scripts are the targeted checks used during the
-revision (JST baseline, N-scaling, curvature diagnostic, non-convex data,
-T=1 convergence, and the regularization path). They are retained for
-completeness; the main E1-E8 drivers reproduce the tables and figures.
+The `experiments/v13_c*.py` scripts are targeted checks (JST baseline,
+N-scaling, curvature diagnostic, non-convex data, T=1 convergence, and the
+regularization path). The `v13` prefix is a historical file-name label; it
+is retained so that the recorded result files remain traceable. The main
+E1-E8 drivers reproduce the tables and figures.
 
 ## Data provenance
 
 - `results/raw/` contains the twelve NPZ runs needed for Figures 1-6
   (ellipse area/energy, temporal/spatial convergence, long-time ellipse).
 - `data/archive/` contains the six pentagon/triangle long-time NPZ runs
-  needed for Figures 2, 4, 5 and 6.
+  needed for Figures 4, 5 and 6.
 - `results/processed/` contains the summary JSON/CSV files from the complete
   experiment suite. The full raw data set is not included to keep the
   submission archive small; it can be regenerated with
   `code/run_all_experiments.py`.
+
+## Processed table index
+
+`results/processed/tableN.txt` are experiment-level summaries, not
+manuscript table numbers: table3 = E1, table4 = E2, table5 = E3,
+table6 = E4/E7, table7 = E5, table8 = E7b. The manuscript table sources
+are in `04_LaTeX_Source/tables/`.
+
+## Long-time status semantics
+
+In `results/processed/e5_longtime.csv`, `status=fail` for the `*_APB_off`
+ellipse rows means that the 0.1% equilibrium-radius criterion was not met;
+it does not indicate a Newton failure. The manuscript's Table 5 uses these
+plain APB runs (zero regularization calls). The `*_APB_thr2` rows are the
+regularized variant and are not the manuscript table.
+
+`results/processed/e2_stability_scan.json` records the 18-configuration
+stability scan (12 ok, 6 fail); the regularization-path check is in
+`results/processed/v13_c7_reg.json` (fitted order 0.32). Both are discussed
+in Appendix D of the supplement.
 
 ## Notes
 

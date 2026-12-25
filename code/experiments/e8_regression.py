@@ -6,7 +6,7 @@ extracts the observed values used in Table C.1.  The n=1 SP-vs-L
 regression is run on the ellipse (N=2048, T=0.25, M=20/40/80); both the
 manifold distance and the relative area difference are reported.  The
 latter is the ~1e-7 quantity explained by the time-average O(tau^2) and
-the spatial-pairing O(h^2) difference (P1-1).
+the spatial-pairing O(h^2) difference.
 """
 import io
 import os
@@ -60,10 +60,7 @@ def _max(pat, text):
 def parse_observations(outputs):
     """Extract the Table C.1 observed values from the test outputs."""
     t = outputs.get('test_area_identity.py', '')
-    area = max(_max(r'max nodal area-identity error\s*:\s*([0-9.eE+-]+)', t),
-               _max(r'max edgewise area-identity err:\s*([0-9.eE+-]+)', t),
-               _max(r'max \|sum_i N_i\|\s*:\s*([0-9.eE+-]+)', t),
-               _max(r'max mean-annihilation residual\s*:\s*([0-9.eE+-]+)', t))
+    area = _max(r'max nodal area-identity error\s*:\s*([0-9.eE+-]+)', t)
     return dict(
         area_identity=area,
         energy_identity=_max(r'diff=([0-9.eE+-]+)',
